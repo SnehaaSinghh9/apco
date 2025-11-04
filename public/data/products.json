@@ -1,0 +1,2034 @@
+{
+  "categories": [
+    {
+      "id": "poles",
+      "name": "Poles",
+      "image": "/images/categories/Poles.jpg",
+      "subcategories": [
+        {
+          "id": "decorative_brackets",
+          "name": "Decorative Brackets",
+          "image": "/images/categories/PoleLights/DecorativeBrackets/decbrac.jpg",
+          "products": [
+            {
+              "id": "decbrac1",
+              "name": "Decbrac 1",
+              "description": "Decbrac product number 1.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac1.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "decbrac2",
+              "name": "Decbrac 2",
+              "description": "Decbrac product number 2.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac2.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "decbrac3",
+              "name": "Decbrac 3",
+              "description": "Decbrac product number 3.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac3.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "decbrac4",
+              "name": "Decbrac 4",
+              "description": "Decbrac product number 4.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac4.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "decbrac5",
+              "name": "Decbrac 5",
+              "description": "Decbrac product number 5.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac5.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "decbrac6",
+              "name": "Decbrac 6",
+              "description": "Decbrac product number 6.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac6.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "decbrac7",
+              "name": "Decbrac 7",
+              "description": "Decbrac product number 7.",
+              "images": [
+                "/images/categories/PoleLights/DecorativeBrackets/decbrac7.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "garden_lighting_poles",
+          "name": "Garden Lighting Poles",
+          "image": "/images/categories/PoleLights/GardenPole/gardenpole.jpg",
+          "groups": [
+            {
+              "id": "double_arm",
+              "name": "Double Arm",
+              "products": [
+                {   
+                  "id": "garpole1",
+                  "name": "Garpole 1",
+                  "description": "Garpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole2",
+                  "name": "Garpole 2",
+                  "description": "Garpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole3",
+                  "name": "Garpole 3",
+                  "description": "Garpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole4",
+                  "name": "Garpole 4",
+                  "description": "Garpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole5",
+                  "name": "Garpole 5",
+                  "description": "Garpole product number 5.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole5.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole6",
+                  "name": "Garpole 6",
+                  "description": "Garpole product number 6.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole6.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole7",
+                  "name": "Garpole 7",
+                  "description": "Garpole product number 7.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole7.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole8",
+                  "name": "Garpole 8",
+                  "description": "Garpole product number 8.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole8.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole9",
+                  "name": "Garpole 9",
+                  "description": "Garpole product number 9.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole9.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole10",
+                  "name": "Garpole 10",
+                  "description": "Garpole product number 10.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/doubleArm/garpole10.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "single_arm",
+              "name": "Single Arm",
+              "products": [
+                {
+                  "id": "garpole1",
+                  "name": "Garpole 1",
+                  "description": "Garpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/singleArm/garpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole2",
+                  "name": "Garpole 2",
+                  "description": "Garpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/singleArm/garpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole3",
+                  "name": "Garpole 3",
+                  "description": "Garpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/singleArm/garpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole4",
+                  "name": "Garpole 4",
+                  "description": "Garpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/singleArm/garpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "straight_pole",
+              "name": "Straight Pole",
+              "products": [
+                {
+                  "id": "garpole1",
+                  "name": "Garpole 1",
+                  "description": "Garpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole2",
+                  "name": "Garpole 2",
+                  "description": "Garpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole3",
+                  "name": "Garpole 3",
+                  "description": "Garpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole4",
+                  "name": "Garpole 4",
+                  "description": "Garpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole5",
+                  "name": "Garpole 5",
+                  "description": "Garpole product number 5.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole5.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole6",
+                  "name": "Garpole 6",
+                  "description": "Garpole product number 6.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole6.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole7",
+                  "name": "Garpole 7",
+                  "description": "Garpole product number 7.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole7.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "garpole8",
+                  "name": "Garpole 8",
+                  "description": "Garpole product number 8.",
+                  "images": [
+                    "/images/categories/PoleLights/GardenPole/straightPole/garpole8.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "square_lighting_poles",
+          "name": "Square Lighting Poles",
+          "image": "/images/categories/PoleLights/SquarePole/sqrpole.jpg",
+          "groups": [
+            {
+              "id": "double_arm",
+              "name": "Double Arm",
+              "products": [
+                {
+                  "id": "sqrpole1",
+                  "name": "Sqrpole 1",
+                  "description": "Sqrpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole2",
+                  "name": "Sqrpole 2",
+                  "description": "Sqrpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole3",
+                  "name": "Sqrpole 3",
+                  "description": "Sqrpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole4",
+                  "name": "Sqrpole 4",
+                  "description": "Sqrpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole5",
+                  "name": "Sqrpole 5",
+                  "description": "Sqrpole product number 5.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole5.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole6",
+                  "name": "Sqrpole 6",
+                  "description": "Sqrpole product number 6.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole6.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole7",
+                  "name": "Sqrpole 7",
+                  "description": "Sqrpole product number 7.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole7.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole8",
+                  "name": "Sqrpole 8",
+                  "description": "Sqrpole product number 8.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole8.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole9",
+                  "name": "Sqrpole 9",
+                  "description": "Sqrpole product number 9.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole9.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole10",
+                  "name": "Sqrpole 10",
+                  "description": "Sqrpole product number 10.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole10.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole11",
+                  "name": "Sqrpole 11",
+                  "description": "Sqrpole product number 11.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole11.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole12",
+                  "name": "Sqrpole 12",
+                  "description": "Sqrpole product number 12.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole12.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole13",
+                  "name": "Sqrpole 13",
+                  "description": "Sqrpole product number 13.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole13.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole14",
+                  "name": "Sqrpole 14",
+                  "description": "Sqrpole product number 14.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole14.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole15",
+                  "name": "Sqrpole 15",
+                  "description": "Sqrpole product number 15.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/doubleArm/sqrpole15.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "single_arm",
+              "name": "Single Arm",
+              "products": [
+                {
+                  "id": "sqrpole1",
+                  "name": "Sqrpole 1",
+                  "description": "Sqrpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole2",
+                  "name": "Sqrpole 2",
+                  "description": "Sqrpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole3",
+                  "name": "Sqrpole 3",
+                  "description": "Sqrpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole4",
+                  "name": "Sqrpole 4",
+                  "description": "Sqrpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole5",
+                  "name": "Sqrpole 5",
+                  "description": "Sqrpole product number 5.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole5.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole6",
+                  "name": "Sqrpole 6",
+                  "description": "Sqrpole product number 6.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole6.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole7",
+                  "name": "Sqrpole 7",
+                  "description": "Sqrpole product number 7.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole7.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole8",
+                  "name": "Sqrpole 8",
+                  "description": "Sqrpole product number 8.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole8.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole9",
+                  "name": "Sqrpole 9",
+                  "description": "Sqrpole product number 9.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole9.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole10",
+                  "name": "Sqrpole 10",
+                  "description": "Sqrpole product number 10.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole10.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole11",
+                  "name": "Sqrpole 11",
+                  "description": "Sqrpole product number 11.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole11.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole12",
+                  "name": "Sqrpole 12",
+                  "description": "Sqrpole product number 12.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole12.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "sqrpole13",
+                  "name": "Sqrpole 13",
+                  "description": "Sqrpole product number 13.",
+                  "images": [
+                    "/images/categories/PoleLights/SquarePole/singleArm/sqrpole13.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "architecture_lighting_poles",
+          "name": "Architecture Lighting Poles",
+          "image": "/images/categories/PoleLights/ArchitecturePoleLights/archpole.jpg",
+          "groups": [
+            {
+              "id": "double_arm",
+              "name": "Double Arm Pole Lights",
+              "products": [
+                {
+                  "id": "archpole1",
+                  "name": "Archpole 1",
+                  "description": "Archpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole2",
+                  "name": "Archpole 2",
+                  "description": "Archpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole3",
+                  "name": "Archpole 3",
+                  "description": "Archpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole4",
+                  "name": "Archpole 4",
+                  "description": "Archpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole5",
+                  "name": "Archpole 5",
+                  "description": "Archpole product number 5.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole5.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole6",
+                  "name": "Archpole 6",
+                  "description": "Archpole product number 6.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole6.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole7",
+                  "name": "Archpole 7",
+                  "description": "Archpole product number 7.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole7.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole8",
+                  "name": "Archpole 8",
+                  "description": "Archpole product number 8.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole8.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole9",
+                  "name": "Archpole 9",
+                  "description": "Archpole product number 9.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole9.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole10",
+                  "name": "Archpole 10",
+                  "description": "Archpole product number 10.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole10.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole11",
+                  "name": "Archpole 11",
+                  "description": "Archpole product number 11.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole11.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole12",
+                  "name": "Archpole 12",
+                  "description": "Archpole product number 12.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole12.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole13",
+                  "name": "Archpole 13",
+                  "description": "Archpole product number 13.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole13.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole14",
+                  "name": "Archpole 14",
+                  "description": "Archpole product number 14.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole14.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole15",
+                  "name": "Archpole 15",
+                  "description": "Archpole product number 15.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole15.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole16",
+                  "name": "Archpole 16",
+                  "description": "Archpole product number 16.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole16.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole17",
+                  "name": "Archpole 17",
+                  "description": "Archpole product number 17.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole17.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole18",
+                  "name": "Archpole 18",
+                  "description": "Archpole product number 18.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole18.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole19",
+                  "name": "Archpole 19",
+                  "description": "Archpole product number 19.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/doubleArm/archpole19.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "single_arm",
+              "name": "Single Arm Pole Lights",
+              "products": [
+                {
+                  "id": "archpole1",
+                  "name": "Archpole 1",
+                  "description": "Archpole product number 1.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole1.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole2",
+                  "name": "Archpole 2",
+                  "description": "Archpole product number 2.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole2.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole3",
+                  "name": "Archpole 3",
+                  "description": "Archpole product number 3.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole3.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole4",
+                  "name": "Archpole 4",
+                  "description": "Archpole product number 4.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole4.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole5",
+                  "name": "Archpole 5",
+                  "description": "Archpole product number 5.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole5.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole6",
+                  "name": "Archpole 6",
+                  "description": "Archpole product number 6.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole6.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole7",
+                  "name": "Archpole 7",
+                  "description": "Archpole product number 7.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole7.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole8",
+                  "name": "Archpole 8",
+                  "description": "Archpole product number 8.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole8.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole9",
+                  "name": "Archpole 9",
+                  "description": "Archpole product number 9.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole9.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole10",
+                  "name": "Archpole 10",
+                  "description": "Archpole product number 10.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole10.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                },
+                {
+                  "id": "archpole11",
+                  "name": "Archpole 11",
+                  "description": "Archpole product number 11.",
+                  "images": [
+                    "/images/categories/PoleLights/ArchitecturePoleLights/singleArm/archpole11.jpg"
+                  ],
+                  "features": [
+                    "Weatherproof",
+                    "Rust-resistant",
+                    "Modern design",
+                    "Easy installation"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoor",
+      "name": "Outdoor",
+      "image": "/images/categories/Outdoor.jpg",
+      "subcategories": [
+        {
+          "id": "bollards",
+          "name": "Bollards",
+          "image": "/images/categories/OutdoorLights/bollards/bollard.jpg",
+          "products": [
+            {
+              "id": "bol1",
+              "name": "Bollard Light 1",
+              "description": "Bollard Light product number 1.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard1.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol2",
+              "name": "Bollard Light 2",
+              "description": "Bollard Light product number 2.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard2.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol3",
+              "name": "Bollard Light 3",
+              "description": "Bollard Light product number 3.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard3.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol4",
+              "name": "Bollard Light 4",
+              "description": "Bollard Light product number 4.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard4.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol5",
+              "name": "Bollard Light 5",
+              "description": "Bollard Light product number 5.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard5.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol6",
+              "name": "Bollard Light 6",
+              "description": "Bollard Light product number 6.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard6.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol7",
+              "name": "Bollard Light 7",
+              "description": "Bollard Light product number 7.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard7.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol8",
+              "name": "Bollard Light 8",
+              "description": "Bollard Light product number 8.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard8.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol9",
+              "name": "Bollard Light 9",
+              "description": "Bollard Light product number 9.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard9.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol10",
+              "name": "Bollard Light 10",
+              "description": "Bollard Light product number 10.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard10.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol11",
+              "name": "Bollard Light 11",
+              "description": "Bollard Light product number 11.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard11.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol12",
+              "name": "Bollard Light 12",
+              "description": "Bollard Light product number 12.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard12.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol13",
+              "name": "Bollard Light 13",
+              "description": "Bollard Light product number 13.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard13.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol14",
+              "name": "Bollard Light 14",
+              "description": "Bollard Light product number 14.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard14.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol15",
+              "name": "Bollard Light 15",
+              "description": "Bollard Light product number 15.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard15.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol16",
+              "name": "Bollard Light 16",
+              "description": "Bollard Light product number 16.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard16.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol17",
+              "name": "Bollard Light 17",
+              "description": "Bollard Light product number 17.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard17.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol18",
+              "name": "Bollard Light 18",
+              "description": "Bollard Light product number 18.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard18.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "bol19",
+              "name": "Bollard Light 19",
+              "description": "Bollard Light product number 19.",
+              "images": [
+                "/images/categories/OutdoorLights/bollards/bollard19.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "column_lights",
+          "name": "Column Lights",
+          "image": "/images/categories/OutdoorLights/columnLight/columnLight.jpg",
+          "products": [
+            {
+              "id": "col1",
+              "name": "Column Light 1",
+              "description": "Column Light product number 1.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight1.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col2",
+              "name": "Column Light 2",
+              "description": "Column Light product number 2.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight2.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col3",
+              "name": "Column Light 3",
+              "description": "Column Light product number 3.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight3.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col4",
+              "name": "Column Light 4",
+              "description": "Column Light product number 4.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight4.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col5",
+              "name": "Column Light 5",
+              "description": "Column Light product number 5.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight5.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col6",
+              "name": "Column Light 6",
+              "description": "Column Light product number 6.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight6.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col7",
+              "name": "Column Light 7",
+              "description": "Column Light product number 7.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight7.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col8",
+              "name": "Column Light 8",
+              "description": "Column Light product number 8.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight8.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col9",
+              "name": "Column Light 9",
+              "description": "Column Light product number 9.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight9.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col10",
+              "name": "Column Light 10",
+              "description": "Column Light product number 10.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight10.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "col11",
+              "name": "Column Light 11",
+              "description": "Column Light product number 11.",
+              "images": [
+                "/images/categories/OutdoorLights/columnLight/columnLight11.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flood_lights",
+          "name": "Flood Lights",
+          "image": "/images/categories/OutdoorLights/floodLight/floodLight.jpg",
+          "products": [
+            {
+              "id": "flood1",
+              "name": "Flood Light 1",
+              "description": "Flood Light product number 1.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight1.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood2",
+              "name": "Flood Light 2",
+              "description": "Flood Light product number 2.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight2.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood3",
+              "name": "Flood Light 3",
+              "description": "Flood Light product number 3.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight3.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood4",
+              "name": "Flood Light 4",
+              "description": "Flood Light product number 4.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight4.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood5",
+              "name": "Flood Light 5",
+              "description": "Flood Light product number 5.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight5.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood6",
+              "name": "Flood Light 6",
+              "description": "Flood Light product number 6.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight6.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood7",
+              "name": "Flood Light 7",
+              "description": "Flood Light product number 7.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight7.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood8",
+              "name": "Flood Light 8",
+              "description": "Flood Light product number 8.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight8.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood9",
+              "name": "Flood Light 9",
+              "description": "Flood Light product number 9.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight9.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood10",
+              "name": "Flood Light 10",
+              "description": "Flood Light product number 10.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight10.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood11",
+              "name": "Flood Light 11",
+              "description": "Flood Light product number 11.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight11.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood12",
+              "name": "Flood Light 12",
+              "description": "Flood Light product number 12.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight12.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood13",
+              "name": "Flood Light 13",
+              "description": "Flood Light product number 13.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight13.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood14",
+              "name": "Flood Light 14",
+              "description": "Flood Light product number 14.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight14.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood15",
+              "name": "Flood Light 15",
+              "description": "Flood Light product number 15.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight15.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood16",
+              "name": "Flood Light 16",
+              "description": "Flood Light product number 16.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight16.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood17",
+              "name": "Flood Light 17",
+              "description": "Flood Light product number 17.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight17.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "flood18",
+              "name": "Flood Light 18",
+              "description": "Flood Light product number 18.",
+              "images": [
+                "/images/categories/OutdoorLights/floodLight/floodLight18.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ceiling_lights",
+          "name": "Ceiling Lights",
+          "image": "/images/categories/OutdoorLights/ceilingLight/ceilingLight.jpg",
+          "products": [
+            {
+              "id": "ceil1",
+              "name": "Ceiling Light 1",
+              "description": "Ceiling Light product number 1.",
+              "images": [
+                "/images/categories/OutdoorLights/ceilingLight/ceilingLight1.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            },
+            {
+              "id": "ceil2",
+              "name": "Ceiling Light 2",
+              "description": "Ceiling Light product number 2.",
+              "images": [
+                "/images/categories/OutdoorLights/ceilingLight/ceilingLight2.jpg"
+              ],
+              "features": [
+                "Weatherproof",
+                "Rust-resistant",
+                "Modern design",
+                "Easy installation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+.about-container {
+  font-family: 'Segoe UI', sans-serif;
+  padding: 60px 20px;
+  background-color: #f1efef;
+  color: #222;
+}
+
+.about-header {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 60px;
+}
+
+.about-header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.about-header h1 span {
+  color: #555; /* Replaced blue */
+}
+
+.about-header p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.leadership-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.leadership-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.leaders {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.leader-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+  max-width: 320px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.leader-card:hover {
+  transform: translateY(-10px);
+}
+
+.leader-card img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.leader-card h3 {
+  color: #222;
+}
+
+.leader-card .title {
+  font-weight: bold;
+  color: #555; /* Replaced blue */
+  margin: 8px 0;
+}
+
+.leader-card p {
+  color: #555;
+  font-size: 14px;
+}
+
+.mission-vision {
+  text-align: center;
+}
+
+.mission-vision h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.mv-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .mv-cards {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.mv-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  width: 380px;
+  text-align: center;
+  color: #555;
+}
+
+.mv-card h3 {
+  color: #222; /* Replaced blue */
+  margin-bottom: 10px;
+}

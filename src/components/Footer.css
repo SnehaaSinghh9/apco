@@ -1,0 +1,168 @@
+.footer-container {
+  background-color: #fff; /* Match header */
+  color: #222;            /* Match header */
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-logo-section {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.footer-logo-section h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #222;
+}
+
+.footer-logo-section p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #333; /* Softer than black */
+}
+
+.footer-logo-section address {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.footer-contact-section {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+  margin-bottom: 15px;
+  margin-left: 20px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer-contact-section p {
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  gap: 10px;
+  margin: 5px 0;
+  color: #555;
+}
+
+.footer-contact-section .icon {
+  color: #222; /* Icon color */
+  font-size: 16px;
+}
+
+.contact-link {
+  color: #555;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #000;
+}
+
+
+.business-icons {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.business-icon {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.business-icon:hover {
+  transform: scale(1.1);
+}
+
+.footer-social-section {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.footer-social-section p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: left;
+  gap: 10px;
+}
+
+.social-icons a {
+  color: #222;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #555; /* Optional: keep accent if needed */
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #ccc;
+  font-size: 12px;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer-logo-section,
+  .footer-contact-section,
+  .footer-social-section {
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .footer-logo-section h2 {
+    font-size: 20px;
+  }
+
+  .footer-logo-section address,
+  .footer-contact-section p,
+  .footer-social-section p {
+    font-size: 13px;
+    color: #444;
+  }
+
+  .business-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .social-icons a {
+    font-size: 18px;
+  }
+}

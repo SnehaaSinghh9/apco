@@ -1,0 +1,102 @@
+/* Header.css */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #222;
+    font-family: 'Arial', sans-serif;
+    position: relative;
+    height: 60px; /* Fixed header height */
+    overflow: hidden; /* Prevent content from stretching the header */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Left Section: Logo and Company Name */
+  .header-left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    width: 150px;
+    height: 54px;
+    margin-right: 10px;
+    /* margin-top: -30px; */
+  }
+  
+  .company-name {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Navigation Menu */
+  .header-nav {
+    text-align: right;
+  }
+  
+  .nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-link {
+    color: #222;
+    text-decoration: none;
+    font-size: 17px;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    color: #007bff;
+  }
+  
+  /* Hamburger Menu Button */
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .menu-toggle {
+      display: block;
+    }
+  
+    .header-nav {
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      background-color: #333;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      width: 200px;
+      display: none;
+      flex-direction: column;
+      padding: 10px 0;
+    }
+  
+    .header-nav.open {
+      display: flex;
+    }
+  
+    .nav-list {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .nav-link {
+      font-size: 14px;
+      padding: 10px;
+      text-align: center;
+    }
+  }
+      
